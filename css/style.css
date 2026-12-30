@@ -116,6 +116,15 @@ img { display: block; max-width: 100%; }
 .js { color: #171717; background: #f7df1e; font-size: 17px; }
 .react { color: #54d7f2; background: transparent; font-size: 38px; }
 .ps { color: #57b8ff; background: #102e50; font-size: 21px; }
+.canva {
+    background: rgba(0, 196, 204, 0.12);
+}
+
+.canva img {
+    width: 27px;
+    height: 27px;
+    object-fit: contain;
+}
 .skill-card h3 { font-size: 12px; }
 .skill-card p { margin-top: 2px; color: #9f99aa; font-size: 11px; text-align: center; }
 
